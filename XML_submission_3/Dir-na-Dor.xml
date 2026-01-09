@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="out/Anjela_Duval.rnc" type="application/relax-ng-compact-syntax"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Description of Dir-na-Dor's poem</title>
+            <respStmt>
+               <resp>Encoding by</resp>
+               <name>Charline Emiry</name>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <p>Encoded on <date when="2025-11-16">16 novembre 2025</date> for the evaluation of the<title>Modelling humanities data with TEI-XML</title> course.</p>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <country>France</country>
+                  <settlement>Paris</settlement>
+                  <repository>Bibliothèque nationale de France</repository>
+                  <idno>8-YN-33</idno>
+               </msIdentifier>
+               <msContents>
+                  <msItem>
+                     <author>Dir-na-Dor</author>
+                     <title level="a">Mouez chiminal an ti kouet</title>
+                     <title type="traduction">The chimney of the ruined house</title>
+                     <textLang mainLang="br">Breton</textLang>
+                     <bibl>
+                        <title level="m">Bleuniou Breiz-Izel, dibab barzoniezou kurunet gant Kevredigez breiz e Kemperle. Fleurs de Basse-Bretagne, choix de poésies couronnées par l'Union régionaliste bretonne à Quimperlé.</title>
+                        <publisher>Plihon et Hommay</publisher>
+                        <pubPlace>Rennes</pubPlace>
+                        <date when="1902">1902</date>
+                     </bibl>
+                  </msItem>
+               </msContents>
+               <physDesc>
+                  <p><ref target="ark:/12148/bpt6k1413744x">Scan of the book in the digitized collections of Yroise</ref></p>
+                  <objectDesc form="book"/>
+               </physDesc>
+               <history>
+                  <origin>
+                     <origPlace>France</origPlace> 
+                     <origDate when="1902">1902</origDate>
+                  </origin>
+               </history>
+            </msDesc>
+            <listPerson>
+               <person xml:id="EaM">
+                  <persName xml:lang="br">Erwan ar Moal</persName>
+                  <persName xml:lang="fr">Yves Le Moal</persName>
+                  <persName type="penName">Dir-na-Dor</persName>
+                  <idno type="wikidata">Q3057547</idno>
+                  <note>French writer in the Breton language</note>
+                  <birth when="1874-02-09">9 February 1874</birth>
+                  <death when="1957-02-14">14 February 1957</death>
+               </person>
+            </listPerson>
+         </sourceDesc>
+      </fileDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <figure type="ornament" place="top" n="1">
+            <figDesc>Ornamental design on the top of the page</figDesc>
+         </figure>
+         <head>Mouez chiminal an ti kouet</head>
+         <lg type="heptastich" n="1">
+            <l>« Me oe chiminal eur c'hoz ti,</l>
+            <l>Zavet gant koz vein ha koz pri.</l>
+            <l>Nan oun nag uhel na ledan ;</l>
+            <l>Anzav a ran hep aoun na mez,</l>
+            <l>Aliesoc'h 'm euz santet c'houez</l>
+            <l>A bato, kik sal ha krampoez</l>
+            <l>Evit a gik rost hag aman.</l>
+         </lg>
+         <lg type="sestet" n="2">
+            <l>Koulskoude gwech all, da goulz noz,</l>
+            <l>An holl dorejou zerret kloz,</l>
+            <l>Treid en oaled ha penn en êr,</l>
+            <l>Me a lare da bep unan :</l>
+            <l>« Aman 'zo tud, aman 'zo tân,</l>
+            <l>Ha 'vit pep kristen digemer. »</l>
+         </lg>
+         <lg type="sestet" n="3">
+            <l>Nag a baour kez am euz tomet,</l>
+            <l>Dindan ma mantel vogedet,</l>
+            <l>Epad nozveziou skorn ar goanv,</l>
+            <l>Ha ped ha ped a wenili</l>
+            <l>'Zo deut da c'houl nejan ganin,</l>
+            <l>D'an neve-amzer ha d'an hanv.</l>
+         </lg>
+         <lg type="sestet" n="4">
+            <l>Kontadennou ha soniou koant,</l>
+            <l>Am euz klevet ive dre gant,</l>
+            <l>Pa oa Fanch an Ti-All o ren,</l>
+            <l>Bep noz, en korn ar fornigel,</l>
+            <l>Gant e gorn berr hag e skudel,</l>
+            <l>War c'horre ar chipot-holen.</l>
+         </lg>
+         <lg type="sestet" n="5">
+            <l>An noziou-ze, an dud dilerc'h,</l>
+            <l>Deuz ma fenn goloet a erc'h,</l>
+            <l>'Wele fulennou o strinkan,</l>
+            <l>Ha furm teuziou ha lutuned,</l>
+            <l>O nijal etouez ma moged,</l>
+            <l>Da lakat anê da spontan.</l>
+         </lg>
+         <lg type="sestet" n="6">
+            <l>Gwelet 'm euz stagan 'n drezen-bod,</l>
+            <l>Gwelet in euz dêvi meur a skod,</l>
+            <l>Da Nedelek gant kalz a fe,</l>
+            <l>Tra ma tremene pep rum tud</l>
+            <l>O bue aman, kwit a vrud,</l>
+            <l>'Vel moged o sevel en nê.</l>
+         </lg>
+         <lg type="heptastich" n="7">
+            <l>Eur sonj ê kement-ze breman ;</l>
+            <l>Na tôn na zôn mui na glevan,</l>
+            <l>An ti koz paour a zo deut mud,</l>
+            <l>Betek ar skrilh a zo tavet,</l>
+            <l>Maro gant riou 'n korn an oaled,</l>
+            <l>Ha me na glevan ken kammed,</l>
+            <l>Nemet mouez kri an avel-yud.</l>
+         </lg>
+         <figure type="ornament" place="bottom" n="2">
+            <figDesc>Ornamental design on the bottom of the page</figDesc>
+         </figure>
+      </body>
+   </text>
+</TEI>

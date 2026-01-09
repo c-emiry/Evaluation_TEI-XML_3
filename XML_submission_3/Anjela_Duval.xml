@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="out/Anjela_Duval.rnc" type="application/relax-ng-compact-syntax"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Description of Añjela Duval's poem</title>
+            <respStmt>
+               <resp>Encoding by</resp>
+               <name>Charline Emiry</name>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <p>Encoded on <date when="2025-11-16">16 novembre 2025</date> for the evaluation of the<title>Modelling humanities data with TEI-XML</title> course.</p>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <country>France</country>
+                  <settlement>Rennes</settlement>
+                  <repository>Rennes 2 University</repository>
+                  <idno>Ms012ADVL_cahier12</idno>
+               </msIdentifier>
+               <msContents>
+                  <msItem>
+                     <author>Añjela Duval</author>
+                     <title level="a">Erch Mezheven</title>
+                     <title type="traduction">June snow</title>
+                     <textLang mainLang="br">Breton</textLang>
+                     <bibl>
+                        <title level="m">Cahier manuscrit n°12</title>
+                        <publisher>Rennes 2 University</publisher>
+                        <pubPlace>Rennes</pubPlace>
+                        <date atLeast="1963">1963</date>
+                     </bibl>
+                  </msItem>
+               </msContents>
+               <physDesc>
+                  <p><ref target="https://bibnum.univ-rennes2.fr/items/show/513">Digital reproduction of the manuscript dated 1963</ref></p>
+                  <objectDesc form="notebook">
+                     <supportDesc><p>Handwritten notebook covered with a plastic sleeve</p></supportDesc>
+                  </objectDesc>
+               </physDesc>
+               <history>
+                  <origin>
+                     <origPlace>France</origPlace> 
+                     <origDate when="1963">1963</origDate>
+                  </origin>
+               </history>
+            </msDesc>
+            <listPerson>
+               <person xml:id="AJ">
+                  <persName xml:lang="br">Añjela Duval</persName>
+                  <persName xml:lang="fr">Marie-Angèle Duval</persName>
+                  <idno type="wikidata">Q2850234</idno>
+                  <note>French poet in the Breton language</note>
+                  <birth when="1905-04-03">3 April 1905</birth>
+                  <death when="1981-11-07">7 November 1981</death>
+               </person>
+            </listPerson>
+         </sourceDesc>
+      </fileDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <figure type="ornament" place="left" n="1">
+            <figDesc>Ornamental design, left of the title</figDesc>
+         </figure>
+         <head>ERCH MEZHEVEN</head>
+         <figure type="ornament" place="right" n="2">
+            <figDesc>Ornamental design, right of the title</figDesc>
+         </figure>
+         <lg type="quatrain" n="1">
+            <l>Brañsigellat ra an haleg.</l>
+            <l>Gant aezhenn flour Mezheven</l>
+            <l>'Nif floupadouiger dumek :</l>
+            <l>Toupennoù gwenn o tispenn...</l>
+         </lg>
+         <lg type="distich" n="2">
+            <l>Ar bisigou o tishilhañ</l>
+            <l>A c'hournif en avel  skañv</l>
+         </lg>
+         <lg type="quatrain" n="3">
+            <l>Koroll 'zo gant ar malzennoù :</l>
+            <l>Nif-dinif a-us d'ar poull.</l>
+            <l>Ha skañvoc'h eget huñvreoù</l>
+            <l>O skeud a gren en dour boull.</l>
+         </lg>
+         <lg type="distich" n="4">
+            <l>Goustad 'tilskenn an Erc'h Klouar <lb/>:</l>
+            <l>Pok Mezheven d'an Douar.</l>
+         </lg>
+         <signed>A.D.</signed>
+         <docDate>1 Gouere 1963</docDate>
+      </body>
+      <back>
+         <div type="lexicon">
+            <entry xml:id="lex1">
+               <form>
+                  <orth>aezhenn flour</orth>
+               </form>
+               <sense value="traduction">soft breeze</sense>
+            </entry> 
+            <entry xml:id="lex2">
+               <form>
+                  <orth>floupadouiger dumek</orth>
+               </form>
+               <sense value="traduction">fluffy flakes</sense>
+            </entry>
+            <entry xml:id="lex3">
+               <form>
+                  <orth>avel</orth>
+               </form>
+               <sense value="traduction">wind</sense>
+            </entry>
+            <entry xml:id="lex4">
+               <form>
+                  <orth>poull</orth>
+               </form>
+               <sense value="traduction" n="1">pond</sense>
+               <sense value="traduction" n="2">water point</sense>
+            </entry>
+            <entry xml:id="lex5">
+               <form>
+                  <orth>erc'h</orth>
+               </form>
+               <sense value="traduction">snow</sense>
+            </entry>
+         </div>
+      </back>
+   </text>
+</TEI>

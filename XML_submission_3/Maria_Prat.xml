@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="out/Anjela_Duval.rnc" type="application/relax-ng-compact-syntax"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Description of Añjela Duval's poem</title>
+            <respStmt>
+               <resp>Encoding by</resp>
+               <name>Charline Emiry</name>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <p>Encoded on <date when="2026-01-09">09 january 2026</date> for the evaluation of the<title>Modelling humanities data with TEI-XML</title> course.</p>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <country>France</country>
+                  <settlement>Guingamp</settlement>
+                  <repository>Institut de Documentation Bretonne et Européenne</repository>
+               </msIdentifier>
+               <msContents>
+                  <msItem>
+                     <author>Maria Prat</author>
+                     <title level="a">Gwalenn ar gwenneli</title>
+                     <title type="traduction">The ring of the bees</title>
+                     <textLang mainLang="br">Breton</textLang>
+                     <bibl>
+                        <title level="m">Barzonegou Maria Prat</title>
+                        <publisher>Copie 22</publisher>
+                        <pubPlace>Pédernec</pubPlace>
+                        <date>20th century</date>
+                     </bibl>
+                  </msItem>
+               </msContents>
+               <physDesc>
+                  <p><ref target="https://bibliotheque.idbe.bzh/ViewerJS/#../data/cle_73/Barzonegou_Maria_Prat_.pdf">Scan of the book in the digitized collections</ref></p>
+                  <objectDesc form="book">
+                     <supportDesc><p>Print book</p></supportDesc>
+                  </objectDesc>
+               </physDesc>
+            </msDesc>
+            <listPerson>
+               <person xml:id="MP">
+                  <persName xml:lang="br">Maria Prat</persName>
+                  <idno type="wikidata">Q3291030</idno>
+                  <note>French writer in the Breton language</note>
+                  <birth when="1906-08-14">14 August 1906</birth>
+                  <death when="2006-05-24">24 May 2006</death>
+               </person>
+            </listPerson>
+         </sourceDesc>
+      </fileDesc>
+  </teiHeader>
+  <text>
+      <body>
+         <head>ERCH MEZHEVEN</head>
+         <lg type="quatrain" n="1">
+            <l>Me'm eus gwelet eur gwenneli</l>
+            <l>La digedon la don ri lon la,</l>
+            <l>A oa gantañ eur begad pri</l>
+            <l>O vont en siminal ma zi.</l>
+         </lg>
+         <lg type="tercet" n="2">
+            <l>Pelec'h, 'mon-me, 'c'h ez evel-se ?</l>
+            <l>D'ober, 'meañ, eun nez newe</l>
+            <l>E-lec'h em oa graet warlene,</l>
+         </lg>
+         <lg type="tercet" n="3">
+            <l>Ar lapousig oa dishual</l>
+            <l>Hag en em lakas da dañsal</l>
+            <l>A-raok diskenn 'n em siminal.</l>
+         </lg>
+         <lg type="tercet" n="4">
+            <l>A greiz-holl 'n eur zellet ouzin</l>
+            <l>Hag en d'astenn e droad klei din</l>
+            <l>'N eur c'houlenn eun dra diganin.</l>
+         </lg>
+         <lg type="tercet" n="5">
+            <l>Deuet, mar plij, da dilemel</l>
+            <l>Eur walenn lakaet du-hont pell</l>
+            <l>War ma zroad 'widoc'h, dimezell.</l>
+         </lg>
+         <lg type="tercet" n="6">
+            <l>Ma mignon karet Jañ-Mari</l>
+            <l>Zoudard du-hont en Aljeri</l>
+            <l>'Nevoa tapet eur gwenneli.</l>
+         </lg>
+         <lg type="tercet" n="7">
+            <l>Laket war e droad eur walenn</l>
+            <l>Peget warni eur berlezenn</l>
+            <l>Da digas d'he dousig Jermen.</l>
+         </lg>
+         <lg type="tercet" n="8">
+            <l>Ma ra ar gwenneli e nez</l>
+            <l>Me raio iwe eun dewez</l>
+            <l>Pa vo distro ma zoudard kaez.</l>
+         </lg>
+         <lg type="tercet" n="9">
+            <l>Neuze 'c'hallo ar gwenneli</l>
+            <l>E-lec'h distrein d' arr Aljeri</l>
+            <l>Chom ganimp hon daou en họn zi.</l>
+         </lg>
+      </body>
+  </text>
+</TEI>
